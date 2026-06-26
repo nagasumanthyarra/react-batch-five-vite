@@ -1,0 +1,68 @@
+.todo-app {
+    background-color: black;
+    text-align: center;
+}
+
+h3{
+    color: red;
+    text-align: center;
+    text-transform:capitalize;
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    margin: 2px;
+    padding:25px;
+}
+input[type="text"] {
+    padding: 12px;
+    width: 350px;
+    border-color:bisque;
+    border-radius: 20px;
+    margin: 10px auto;
+    display: block;
+}
+input[type="submit"]{
+    background-color: green;
+    color: white;
+    border-color: aqua;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    display: block;
+    margin: 2px auto;
+}
+h1{
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: gray;
+    padding: 10px;
+    border-radius: 8px;
+    width: 500px;
+    margin:10px auto;
+}
+ol {
+    list-style: none;
+    padding-left: 0;
+    margin: 20px;
+}
+li {
+    background-color: #f6f4f4;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin:10px auto;
+    width: 500px;
+}
+button {
+    
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
